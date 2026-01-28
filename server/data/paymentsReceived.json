@@ -1,0 +1,41 @@
+{
+  "paymentsReceived": [
+    {
+      "id": "pr-1769145323657",
+      "paymentNumber": "78",
+      "date": "2026-01-23",
+      "referenceNumber": "",
+      "customerId": "19",
+      "customerName": "Mr. prajwal kadam",
+      "customerEmail": "",
+      "invoices": [
+        {
+          "invoiceId": "1769145293859",
+          "invoiceNumber": "INV-00054",
+          "invoiceDate": "2026-01-23",
+          "invoiceAmount": 2116,
+          "amountDue": 2116,
+          "paymentAmount": 2116
+        }
+      ],
+      "mode": "cash",
+      "depositTo": "Petty Cash",
+      "amount": 5000,
+      "unusedAmount": 1624,
+      "bankCharges": 0,
+      "tax": "",
+      "taxAmount": 0,
+      "notes": "Payment for INV-00054",
+      "attachments": [],
+      "sendThankYou": false,
+      "status": "PAID",
+      "paymentType": "invoice_payment",
+      "placeOfSupply": "",
+      "descriptionOfSupply": "",
+      "amountInWords": "Indian Rupee Five Thousand Only",
+      "journalEntries": [],
+      "createdAt": "2026-01-23T05:15:23.655Z"
+    }
+  ],
+  "nextPaymentNumber": 79
+}
